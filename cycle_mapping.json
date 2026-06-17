@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "heidenhain_cycle": "CYCL DEF 200",
+        "sinumerik_cycle": "CYCLE81",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q206", "sinumerik_param": "F"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"}
+        ]
+    },
+    {
+        "id": 2,
+        "heidenhain_cycle": "CYCL DEF 200",
+        "sinumerik_cycle": "CYCLE81",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q206", "sinumerik_param": "F"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"}
+        ]
+    },
+    {
+        "id": 3,
+        "heidenhain_cycle": "CYCL DEF 201",
+        "sinumerik_cycle": "CYCLE82",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q206", "sinumerik_param": "F"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"},
+            {"heidenhain_param": "Q211", "sinumerik_param": "DTB"}
+        ]
+    },
+    {
+        "id": 4,
+        "heidenhain_cycle": "CYCL DEF 203",
+        "sinumerik_cycle": "CYCLE83",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"},
+            {"heidenhain_param": "Q206", "sinumerik_param": "F"},
+            {"heidenhain_param": "Q202", "sinumerik_param": "FDEP"},
+            {"heidenhain_param": "Q212", "sinumerik_param": "DAM"},
+            {"heidenhain_param": "Q213", "sinumerik_param": "VARI"},
+            {"heidenhain_param": "Q211", "sinumerik_param": "DTB"},
+            {"heidenhain_param": "Q210", "sinumerik_param": "DTS"},
+            {"heidenhain_param": "Q208", "sinumerik_param": "FRF"}
+        ]
+    },
+    {
+        "id": 5,
+        "heidenhain_cycle": "CYCL DEF 204",
+        "sinumerik_cycle": "CYCLE85",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"},
+            {"heidenhain_param": "Q206", "sinumerik_param": "FFR"},
+            {"heidenhain_param": "Q208", "sinumerik_param": "RFR"},
+            {"heidenhain_param": "Q211", "sinumerik_param": "DTB"}
+        ]
+    },
+    {
+        "id": 6,
+        "heidenhain_cycle": "CYCL DEF 205",
+        "sinumerik_cycle": "CYCLE84",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"},
+            {"heidenhain_param": "Q211", "sinumerik_param": "DTB"}
+        ]
+    },
+    {
+        "id": 7,
+        "heidenhain_cycle": "CYCL DEF 206",
+        "sinumerik_cycle": "CYCLE70",
+        "parameters": [
+            {"heidenhain_param": "Q335", "sinumerik_param": "_RAD"},
+            {"heidenhain_param": "Q239", "sinumerik_param": "_PIT"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "_DEP"},
+            {"heidenhain_param": "Q351", "sinumerik_param": "DIR"},
+            {"heidenhain_param": "Q207", "sinumerik_param": "_F"},
+            {"heidenhain_param": "Q253", "sinumerik_param": "_FALD"},
+            {"heidenhain_param": "Q200", "sinumerik_param": "_RPS"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "_RPAP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "_RPO"},
+            {"heidenhain_param": "Q355", "sinumerik_param": "_NR"}
+        ]
+    },
+    {
+        "id": 8,
+        "heidenhain_cycle": "CYCL DEF 207",
+        "sinumerik_cycle": "CYCLE86",
+        "parameters": [
+            {"heidenhain_param": "Q200", "sinumerik_param": "SDIS"},
+            {"heidenhain_param": "Q201", "sinumerik_param": "DP"},
+            {"heidenhain_param": "Q203", "sinumerik_param": "RFP"},
+            {"heidenhain_param": "Q204", "sinumerik_param": "RTP"},
+            {"heidenhain_param": "Q206", "sinumerik_param": "_FFR"},
+            {"heidenhain_param": "Q208", "sinumerik_param": "_RFR"},
+            {"heidenhain_param": "Q211", "sinumerik_param": "DTB"},
+            {"heidenhain_param": "Q214", "sinumerik_param": "DIR"},
+            {"heidenhain_param": "Q336", "sinumerik_param": "_PO"}
+        ]
+    },
+    {
+        "id": 9,
+        "heidenhain_cycle": "PLANE SPATIAL",
+        "sinumerik_cycle": "CYCLE800",
+        "parameters": [
+            {"heidenhain_param": "SPA", "sinumerik_param": "_X"},
+            {"heidenhain_param": "SPB", "sinumerik_param": "_Y"},
+            {"heidenhain_param": "SPC", "sinumerik_param": "_Z"},
+            {"heidenhain_param": "TURN", "sinumerik_param": "_V"},
+            {"heidenhain_param": "SEQ", "sinumerik_param": "_TYP"}
+        ]
+    }
+]
